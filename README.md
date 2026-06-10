@@ -6,12 +6,12 @@ Privacy Policy for the **JobAssist AI** Chrome Extension, hosted via GitHub Page
 
 Once GitHub Pages is enabled (see below), the policy is available at:
 
-- https://praveenprojectsgit.github.io/Autoapply-privacy-policy/
+- https://praveenprojectsgit.github.io/ignovalabs-privacy-policy/
 
 `index.html` and `privacy.html` contain the same content, so both of these work:
 
-- https://praveenprojectsgit.github.io/Autoapply-privacy-policy/
-- https://praveenprojectsgit.github.io/Autoapply-privacy-policy/privacy.html
+- https://praveenprojectsgit.github.io/ignovalabs-privacy-policy/
+- https://praveenprojectsgit.github.io/ignovalabs-privacy-policy/privacy.html
 
 ## How to enable GitHub Pages
 
