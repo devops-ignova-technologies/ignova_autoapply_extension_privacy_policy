@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — JobAssist AI</title>
+  <meta name="description" content="Privacy Policy for the JobAssist AI Chrome Extension.">
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --ink: #1c2330;
+      --muted: #5b6675;
+      --accent: #2f6df6;
+      --border: #e6e9ef;
+      --code: #eef2f8;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+    header.page {
+      background: linear-gradient(135deg, #2f6df6 0%, #5a3df6 100%);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header.page h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.01em; }
+    header.page p { margin: 0; opacity: 0.92; font-size: 15px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 28px;
+      margin-top: 22px;
+      box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+    }
+    .meta {
+      display: flex; flex-wrap: wrap; gap: 8px 24px;
+      font-size: 14px; color: var(--muted); margin-top: -6px;
+    }
+    .meta strong { color: var(--ink); }
+    h2 {
+      font-size: 20px; margin: 34px 0 10px; padding-bottom: 6px;
+      border-bottom: 2px solid var(--border); letter-spacing: -0.01em;
+    }
+    h3 { font-size: 16px; margin: 20px 0 6px; }
+    p, li { color: var(--ink); }
+    .muted { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 22px; }
+    li { margin: 5px 0; }
+    code {
+      background: var(--code); padding: 1px 6px; border-radius: 5px;
+      font-family: "SF Mono", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 13px;
+    }
+    table {
+      width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14.5px;
+    }
+    th, td { text-align: left; padding: 10px 12px; border: 1px solid var(--border); vertical-align: top; }
+    th { background: #f1f4f9; font-weight: 600; }
+    .pill {
+      display: inline-block; background: #e8f0ff; color: #1f4fd0;
+      border-radius: 999px; padding: 2px 10px; font-size: 12.5px; font-weight: 600;
+    }
+    .note {
+      background: #fff8e6; border: 1px solid #f3e3a8; border-radius: 10px;
+      padding: 12px 16px; font-size: 14.5px; color: #6b5a18;
+    }
+    footer.page {
+      text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header class="page">
+    <h1>JobAssist AI — Privacy Policy</h1>
+    <p>How the JobAssist AI Chrome Extension collects, uses, and protects your data.</p>
+  </header>
+
+  <div class="wrap">
+    <div class="card">
+      <div class="meta">
+        <span><strong>Effective date:</strong> June 9, 2026</span>
+        <span><strong>Last updated:</strong> June 9, 2026</span>
+        <span><strong>Applies to:</strong> JobAssist AI (Chrome Extension, Manifest V3)</span>
+      </div>
+      <p style="margin-top:16px;">
+        JobAssist AI ("the Extension", "we", "us") is a Chrome browser extension that helps you
+        scrape job postings, auto-fill job application forms, and generate tailored resumes. This
+        Privacy Policy explains exactly what data the Extension handles, why, where it goes, and the
+        control you have over it. We have designed the Extension to be <strong>local-first</strong>:
+        your personal data is stored on your own device and is only transmitted to a third-party
+        service when a feature you actively trigger requires it.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>1. Summary</h2>
+      <ul>
+        <li>We do <strong>not</strong> sell, rent, or share your personal data with data brokers or advertisers.</li>
+        <li>We do <strong>not</strong> use your data for advertising, profiling unrelated to job applications, or any purpose other than providing the Extension's features.</li>
+        <li>Your profile, resume, saved answers, scraped jobs, and API keys are stored <strong>locally</strong> in your browser (<code>chrome.storage.local</code>).</li>
+        <li>Data leaves your device only to the specific service required for a feature you trigger (resume tailoring, Google Sheets logging, or an AI provider you configure).</li>
+        <li>The Extension does <strong>not</strong> access your Gmail, Google Drive, files on your computer, or any local server.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>2. Data We Collect and Store</h2>
+      <p>All of the following is stored locally on your device unless explicitly transmitted (see Section 3). You enter or import this data yourself.</p>
+
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Examples</th><th>Where stored</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Profile / application data</strong></td>
+            <td>Full name, first/last/preferred name, email, phone, date of birth, postal address, city, state, postal code, LinkedIn / GitHub / portfolio links, current job title, years of experience, education, university, graduation year, desired salary.</td>
+            <td>Local (<code>chrome.storage.local</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Voluntary / sensitive self-identification</strong></td>
+            <td>Gender, ethnicity, veteran status, disability status, LGBTQ self-identification, work authorization (US/Canada/UK), visa sponsorship needs, security clearance. These are optional and used only to answer equivalent application questions when you choose to provide them.</td>
+            <td>Local (<code>chrome.storage.local</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Resume content</strong></td>
+            <td>Resume text and/or an uploaded resume (PDF) used for tailoring and autofill.</td>
+            <td>Local (<code>chrome.storage.local</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Saved answers (Knowledge Base)</strong></td>
+            <td>Question/answer pairs you save or harvest from application forms so they can be reused.</td>
+            <td>Local (<code>chrome.storage.local</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Scraped jobs</strong></td>
+            <td>Job titles, companies, locations, descriptions, and links collected from job pages you visit (e.g., Jobright) and application status.</td>
+            <td>Local (<code>chrome.storage.local</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Settings &amp; credentials you provide</strong></td>
+            <td>Your own AI provider API keys (Groq, OpenAI, OpenRouter, Google Gemini), optional local AI URL, Google Spreadsheet ID and tab name, and feature toggles.</td>
+            <td>Local (<code>chrome.storage.local</code>)</td>
+          </tr>
+          <tr>
+            <td><strong>Account / identity</strong></td>
+            <td>Your Google account email address (read via the Chrome <code>identity</code> API) and a cached approval status for the Resume Tailoring service.</td>
+            <td>Local (<code>chrome.storage.local</code>); email also sent to the Tailoring service (see Section 3)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note">
+        The Extension does <strong>not</strong> collect browsing history, keystrokes on unrelated sites,
+        passwords, payment information, or content from pages outside the job/application sites it is
+        explicitly configured to run on.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>3. How We Use Data &amp; Third-Party Services</h2>
+      <p>
+        Data is transmitted off your device <strong>only</strong> when you trigger a feature that needs it.
+        The destinations are limited to the hosts declared in the Extension's manifest. The relevant
+        third-party services are:
+      </p>
+
+      <h3>3.1 Smart Resume Tailor API (resume tailoring &amp; question answering)</h3>
+      <ul>
+        <li><strong>Endpoint:</strong> <code>https://asia-south1-smart-resume-tailor.cloudfunctions.net</code> (Google Cloud Functions).</li>
+        <li><strong>What is sent:</strong> your resume text (or uploaded resume), the target job description, application questions (for AI-generated answers), and your Google account email address (used to verify that your account is approved to use the service).</li>
+        <li><strong>Purpose:</strong> to generate a tailored resume and first-person answers to open-ended application questions, and to enforce a per-user approval allowlist.</li>
+        <li><strong>Processing:</strong> the service uses Google's Gemini model server-side to generate output and returns it to your browser.</li>
+      </ul>
+
+      <h3>3.2 Google Sheets API (optional application tracking)</h3>
+      <ul>
+        <li><strong>Endpoint:</strong> <code>https://sheets.googleapis.com</code>.</li>
+        <li><strong>OAuth scope used:</strong> <code>https://www.googleapis.com/auth/spreadsheets</code>.</li>
+        <li><strong>What is sent:</strong> a row containing the application date, company name, role, a link to your tailored resume, and the job link — appended only to a spreadsheet whose ID <em>you</em> provide.</li>
+        <li><strong>Purpose:</strong> to maintain a job-application tracking sheet that you own and control. This feature is optional; if you do not configure a spreadsheet, no data is sent to Google Sheets.</li>
+        <li>We access only the spreadsheet you specify. We do not list, read, or modify other files in your Google account, and we do not access Google Drive or Gmail.</li>
+      </ul>
+
+      <h3>3.3 AI providers you configure (optional)</h3>
+      <ul>
+        <li><strong>Endpoints (only if you enable and supply a key):</strong> Groq (<code>api.groq.com</code>), OpenAI (<code>api.openai.com</code>), OpenRouter (<code>openrouter.ai</code>), Google Gemini (<code>generativelanguage.googleapis.com</code>), or a local model URL you specify (e.g., Ollama).</li>
+        <li><strong>What is sent:</strong> job descriptions, application questions, and relevant resume/profile snippets needed to generate answers.</li>
+        <li><strong>Purpose:</strong> to generate application answers using the provider you choose. These calls use <em>your</em> API key and are governed by that provider's own privacy policy and terms.</li>
+        <li>If you do not configure any AI provider, these calls are not made.</li>
+      </ul>
+
+      <h3>3.4 Job sites you visit (e.g., Jobright, ATS portals)</h3>
+      <ul>
+        <li>The Extension reads job and form content from job sites and Applicant Tracking System (ATS) pages you open (Workday, Greenhouse, Lever, Ashby, iCIMS, SmartRecruiters, Taleo, Breezy, Jobvite, Workable, BambooHR, ApplyToJob, and similar).</li>
+        <li>It uses your existing logged-in session in those sites to read and fill forms. It does not collect or transmit your credentials for those sites.</li>
+      </ul>
+
+      <div class="note">
+        <strong>Removed integrations.</strong> Earlier development versions referenced Gmail OTP reading,
+        Google Drive upload, a local file-writer server (<code>localhost</code>), and DOCX conversion.
+        These have been <strong>removed</strong>. The current Extension does not request Gmail or Google
+        Drive access, does not communicate with any <code>localhost</code> server as part of its core
+        features, and does not upload your files to Google Drive.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>4. Legal Bases &amp; Purpose Limitation</h2>
+      <p>
+        We process your data solely to provide the features you request: tailoring resumes, answering
+        application questions, auto-filling forms, and (optionally) logging applications to your own
+        spreadsheet. We do not use your data for advertising, resale, credit scoring, or any
+        purpose unrelated to helping you apply for jobs.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>5. Data Retention</h2>
+      <ul>
+        <li><strong>Local data</strong> (profile, resume, saved answers, scraped jobs, settings, API keys, cached approval status) persists in your browser until you delete it, clear the Extension's storage, or uninstall the Extension.</li>
+        <li><strong>Resume Tailoring service:</strong> requests are processed to generate output and return it to you. Your approval record (email address and status) is retained by the service to enforce the allowlist; you may request its deletion (see Section 6).</li>
+        <li><strong>Google Sheets:</strong> rows written to your spreadsheet remain in <em>your</em> Google account and are controlled by you.</li>
+        <li><strong>Third-party AI providers:</strong> retention is governed by each provider's own policy.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>6. Your Rights &amp; How to Delete Your Data</h2>
+      <ul>
+        <li><strong>View / edit:</strong> open the Extension and review or change any profile field, resume, or saved answer at any time.</li>
+        <li><strong>Delete local data:</strong> use the Extension's "Clear" controls, remove individual saved answers, or remove the Extension from <code>chrome://extensions</code>. Uninstalling permanently deletes all locally stored data.</li>
+        <li><strong>Revoke Google access:</strong> remove the Extension's access to your Google account at
+          <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.</li>
+        <li><strong>Delete tailoring-service records:</strong> contact us (Section 11) to request deletion of your approval record (email address and status) from the Resume Tailoring service.</li>
+        <li><strong>Spreadsheet rows:</strong> delete any rows directly in your own Google Sheet.</li>
+        <li>Depending on your jurisdiction (e.g., GDPR/CCPA), you may have additional rights to access, correct, port, or erase your data. Contact us to exercise them.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>7. Security Practices</h2>
+      <ul>
+        <li>All network requests are made over <strong>HTTPS</strong>.</li>
+        <li>Personal data is stored locally in your browser's extension storage rather than on our servers.</li>
+        <li>The Extension requests the <strong>minimum permissions</strong> needed and limits host access to specific job/ATS domains and the named API endpoints in its manifest.</li>
+        <li>Access to the Resume Tailoring service is gated by a per-user approval allowlist.</li>
+        <li>No security system is perfect; we cannot guarantee absolute security, and transmission of data is at your own risk. Keep any API keys you enter confidential.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>8. Children's Privacy</h2>
+      <p>
+        JobAssist AI is intended for job seekers who are <strong>16 years of age or older</strong> and is
+        not directed to children. We do not knowingly collect personal information from children under 13
+        (or the minimum age in your jurisdiction). If you believe a child has provided us with personal
+        data, contact us and we will delete it.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>9. Chrome Web Store Limited Use Disclosure</h2>
+      <p>
+        JobAssist AI's use and transfer of information received from Google APIs adheres to the
+        <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq/" target="_blank" rel="noopener">Chrome Web Store User Data Policy</a>,
+        including the <strong>Limited Use</strong> requirements. Specifically:
+      </p>
+      <ul>
+        <li>We only request access to data that is necessary to provide the Extension's features.</li>
+        <li>We use Google user data only to provide and improve the user-facing features described in this policy.</li>
+        <li>We do <strong>not</strong> transfer Google user data to third parties except as needed to provide or improve those features, to comply with applicable law, or as part of a merger/acquisition with prior consent where required.</li>
+        <li>We do <strong>not</strong> use Google user data for advertising, and we do <strong>not</strong> sell Google user data.</li>
+        <li>We do <strong>not</strong> allow humans to read Google user data unless we have your consent for specific data, it is necessary for security/legal compliance, or the data has been aggregated and anonymized.</li>
+      </ul>
+      <p>
+        Where applicable, the Extension's use of information received from Google APIs also complies with the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+        including its Limited Use requirements.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>10. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy to reflect changes in the Extension or legal requirements.
+        Material changes will be indicated by updating the "Last updated" date above and, where
+        appropriate, through the Extension. Continued use after an update constitutes acceptance of the
+        revised policy.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>11. Contact</h2>
+      <p>
+        For privacy questions, data-deletion requests, or any other concerns about this policy, contact:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> JobAssist AI</li>
+        <li><strong>Email:</strong> <a href="mailto:praveenprojectsgit@gmail.com">praveenprojectsgit@gmail.com</a> <span class="muted">(replace with your preferred support email if different)</span></li>
+        <li><strong>Project repository:</strong> <a href="https://github.com/praveenprojectsgit/Autoapply" target="_blank" rel="noopener">github.com/praveenprojectsgit/Autoapply</a></li>
+      </ul>
+    </div>
+
+    <footer class="page">
+      &copy; 2026 JobAssist AI. This policy is provided for transparency and Chrome Web Store / Google OAuth compliance.
+    </footer>
+  </div>
+</body>
+</html>
