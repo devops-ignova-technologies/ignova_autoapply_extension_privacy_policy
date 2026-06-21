@@ -91,7 +91,7 @@
     <div class="card">
       <div class="meta">
         <span><strong>Effective date:</strong> June 9, 2026</span>
-        <span><strong>Last updated:</strong> June 10, 2026</span>
+        <span><strong>Last updated:</strong> June 21, 2026</span>
         <span><strong>Applies to:</strong> JobAssist AI (Chrome Extension, Manifest V3)</span>
       </div>
       <p style="margin-top:16px;">
@@ -136,7 +136,7 @@
           </tr>
           <tr>
             <td><strong>Resume content</strong></td>
-            <td>Resume text and/or an uploaded resume (PDF) used for tailoring and autofill.</td>
+            <td>Resume text and/or an uploaded resume (PDF or DOCX) used for tailoring and autofill. Uploaded files are parsed locally in your browser.</td>
             <td>Local (<code>chrome.storage.local</code>)</td>
           </tr>
           <tr>
@@ -210,10 +210,11 @@
 
       <div class="note">
         <strong>Removed integrations.</strong> Earlier development versions referenced Gmail OTP reading,
-        Google Drive upload, a local file-writer server (<code>localhost</code>), and DOCX conversion.
+        Google Drive upload, and a local file-writer server (<code>localhost</code>).
         These have been <strong>removed</strong>. The current Extension does not request Gmail or Google
         Drive access, does not communicate with any <code>localhost</code> server as part of its core
-        features, and does not upload your files to Google Drive.
+        features, and does not upload your files to Google Drive. Resume files you upload (PDF or DOCX)
+        are parsed locally in your browser and are never sent to Google Drive.
       </div>
     </div>
 
